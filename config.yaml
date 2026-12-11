@@ -1,0 +1,54 @@
+app: "tablelink"
+app_version: "v0.0.1"
+env: development
+
+password_secret: ""
+signature_secret: ""
+
+http:
+  port: 8001
+  write_timeout: 30
+  read_timeout: 30
+
+log:
+  file_location: "logs"
+  file_tdr_location: "logs"
+  file_max_size: 20
+  file_max_backup: 10
+  file_max_age: 30
+  stdout: true
+
+database:
+  host: 127.0.0.1
+  port: 5432
+  name: trial
+  user: ""
+  password: ""
+  ssl_mode: disable
+  max_idle_conn: 10
+  conn_max_lifetime: 1
+  max_open_conn: 100
+  auto_migrate: false
+
+redis:
+  mode: single
+  address: 127.0.0.1
+  port: 6379
+  password: ""
+  invite_expire: 24h
+  register_expire: 24h
+
+
+jwt:
+  secret: ""
+  access_token_expire: 12h
+  refresh_token_expire: 168h
+  default_timezone: Asia/Jakarta
+basic_auths: ""
+internal_api_key: ""
+
+limiter:
+  user_token_expiration: 60
+  user_token_max: 50
+  login_email_expiration: 60
+  login_email_token_max: 5

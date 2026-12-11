@@ -1,0 +1,13 @@
+logs
+node_modules
+.idea
+.DS_Store
+.env
+.env*
+mocks
+bin
+*.out
+.vscode
+coverage.html
+*.exe
+__debug*
