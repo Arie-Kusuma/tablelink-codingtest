@@ -87,7 +87,7 @@ Using **bitwise validation** (`(g & access) == access` in `HasAccess`) rather th
 
 ```
 PASSWORD_SECRET=changeme
-SIGNATURE_SECRET=pQkcGZIbWCVybJd0okZ5Bs2G1ioHF3xATmvEGEUCO4CrPwgJR1Jiu77WxlU0mlPK
+SIGNATURE_SECRET=sampleasdsecret
 
 DATABASE_HOST="127.0.0.1"
 DATABASE_PORT="54321"
